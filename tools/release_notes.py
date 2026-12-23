@@ -28,8 +28,8 @@ LANGUAGES = {
         "title": "Brano release notes",
         "description": "What changed in each Brano release: additions, changes and fixes, newest first.",
         "heading": "Release notes",
-        "lede": 'What changed in each Brano release, newest first. Get the current release from the <a href="../download/">download page</a>.',
-        "nav": [("../", "Brano"), ("../download/", "Download"), ("../help/", "Help")],
+        "lede": 'What changed in each Brano release, newest first.',
+        "nav": [("../", "Brano"), ("../help/", "Help")],
         "other": ("../es/releases/", "es", "Español"),
         "footer": [("../help/", "Help"), ("mailto:support@onpu.dev", "Support"),
                    ("https://onpu.dev/privacy.html", "Privacy policy"), ("https://onpu.dev/", "Onpu")],
@@ -43,8 +43,8 @@ LANGUAGES = {
         "title": "Notas de versión de Brano",
         "description": "Qué cambió en cada versión de Brano: novedades, cambios y correcciones, de la más reciente a la más antigua.",
         "heading": "Notas de versión",
-        "lede": 'Qué cambió en cada versión de Brano, de la más reciente a la más antigua. Las notas se publican en inglés. La versión actual está en la <a href="../download/">página de descargas</a>.',
-        "nav": [("../", "Brano"), ("../download/", "Descargar"), ("../help/", "Ayuda")],
+        "lede": 'Qué cambió en cada versión de Brano, de la más reciente a la más antigua. Las notas se publican en inglés.',
+        "nav": [("../", "Brano"), ("../help/", "Ayuda")],
         "other": ("../../releases/", "en", "English"),
         "footer": [("../help/", "Ayuda"), ("mailto:support@onpu.dev", "Soporte"),
                    ("https://onpu.dev/privacy.html", "Política de privacidad"), ("https://onpu.dev/", "Onpu")],
@@ -164,7 +164,7 @@ def render_page(lang: str, releases: list[dict]) -> str:
   <meta name="theme-color" content="#111820">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{description}">
-  <meta property="og:image" content="https://onpu.dev/brano/img/brano-hero.webp">
+  <meta property="og:image" content="https://onpu.dev/brano/img/brano-share.jpg">
   <meta property="og:url" content="{cfg["url"]}">
   <link rel="alternate" hreflang="en" href="https://onpu.dev/brano/releases/">
   <link rel="alternate" hreflang="es" href="https://onpu.dev/brano/es/releases/">
@@ -177,7 +177,7 @@ def render_page(lang: str, releases: list[dict]) -> str:
   <header>
     <div class="wrap">
       <nav class="nav">
-        <a href="../"><img src="{up}img/brano-lockup.svg" width="125" height="32" alt="Brano"></a>
+        <a href="../"><img src="{up}img/brano-lockup.svg" width="125" height="37" alt="Brano"></a>
         <ul>
 {nav}
           <li><a href="{other_href}" hreflang="{other_lang}">{other_label}</a></li>

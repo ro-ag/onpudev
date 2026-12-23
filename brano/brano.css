@@ -21,7 +21,7 @@ img { max-width: 100%; height: auto; display: block; }
 .wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
 
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 0; }
-.nav img { height: 2rem; width: auto; }
+.nav img { height: 2.3rem; width: auto; }
 .nav ul { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; font-size: 0.95rem; }
 .nav a { color: var(--muted); text-decoration: none; }
 .nav a:hover { color: var(--paper); }
@@ -60,47 +60,6 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .shot img { width: 100%; }
 .wide { max-width: 88rem; margin: 0 auto; padding: 0 1.25rem; }
-.hero .wide { margin-top: 3rem; }
-
-.view { padding: 7rem 0 0; }
-.view .copy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem 3rem; align-items: end; padding-bottom: 2.25rem; }
-.view#views { padding-top: 5rem; }
-.view#views .copy { padding-bottom: 0; align-items: start; }
-.view#views + .view { padding-top: 5rem; }
-.eyebrow { color: var(--blue-hi); font-size: 0.95rem; font-weight: 600; margin: 0 0 0.4rem; }
-.view h2, .details h2, .themes h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); line-height: 1.1; letter-spacing: -0.025em; margin: 0; font-weight: 650; text-wrap: balance; }
-.view .copy > p { color: var(--muted); margin: 0; max-width: 34rem; }
-
-.details { padding: 7rem 0 0; }
-.details h2, .themes h2 { margin-bottom: 2.25rem; }
-/* Column widths follow the two pictures' proportions, so both stand equally tall. */
-.panels { display: grid; grid-template-columns: minmax(0, 1.608fr) minmax(0, 2.492fr); gap: 2.5rem 1.5rem; }
-.panels figure { margin: 0; }
-.panels .sounds { grid-column: 1 / -1; }
-.panels h3 { margin: 1rem 0 0.2rem; font-size: 1.1rem; }
-.panels p { margin: 0; color: var(--muted); font-size: 0.97rem; max-width: 38rem; }
-
-.themes { padding: 7rem 0 0; }
-.themes fieldset { border: 0; min-width: 0; }
-.themes legend, .themes input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.themes label {
-  display: inline-block; margin: 0 0.5rem 1.25rem 0; padding: 0.5rem 1.1rem; border-radius: 0.6rem; cursor: pointer;
-  background: var(--ink-3); color: var(--muted); font-weight: 600; font-size: 0.95rem;
-}
-.themes label:hover { color: var(--paper); }
-.themes input:checked + label { background: var(--blue); color: #fff; }
-.themes input:focus-visible + label { outline: 2px solid var(--blue-hi); outline-offset: 3px; }
-.stack { display: grid; }
-.stack .shot { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 0.25s, visibility 0.25s; }
-#t-midnight:checked ~ .stack .t-midnight, #t-studio-dark:checked ~ .stack .t-studio-dark,
-#t-daylight:checked ~ .stack .t-daylight, #t-yelcho:checked ~ .stack .t-yelcho { opacity: 1; visibility: visible; }
-
-.grid { padding: 7rem 0 0; }
-.grid h2 { font-size: 1.6rem; letter-spacing: -0.02em; margin: 0 0 1.5rem; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
-.card { background: var(--ink-2); border: 1px solid var(--rule); border-radius: 0.75rem; padding: 1.2rem 1.3rem; }
-.card h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
-.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 
 .closing { text-align: center; padding: 6rem 0 5rem; }
 .closing h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -0.02em; margin: 0 0 1.5rem; }
@@ -112,18 +71,7 @@ footer a { color: var(--muted); }
 @media (max-width: 52rem) {
   .nav ul li.opt { display: none; }
   .nav ul { gap: 1rem; }
-  .view, .view#views + .view, .details, .themes, .grid { padding-top: 4rem; }
-  .view .copy, .panels { grid-template-columns: minmax(0, 1fr); }
-}
-/* On a phone a whole window is too small to read: show the part that matters. */
-@media (max-width: 40rem) {
-  .win img { aspect-ratio: 1; object-fit: cover; object-position: left; }
-  .win.page img { object-position: 50%; }
-  .win.maestro img { object-position: right; }
-  .win.write img { object-position: 38%; }
-  .panels .sounds img { aspect-ratio: 16 / 9; object-fit: cover; object-position: left; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .stack .shot { transition: none; }
 }
