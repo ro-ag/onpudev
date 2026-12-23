@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Descargas de Brano</title>
-  <meta name="description" content="Viene una nueva beta de Brano. No hay descarga hasta que esté lista.">
+  <title>Descargar Brano · Windows, macOS y Linux</title>
+  <meta name="description" content="Descarga la beta actual de Brano para Windows, macOS (Apple Silicon) y Linux x64, con tamaños de archivo y sumas SHA-256.">
   <meta name="theme-color" content="#111820">
-  <meta property="og:title" content="Descargas de Brano">
-  <meta property="og:description" content="Viene una nueva beta de Brano. No hay descarga hasta que esté lista.">
+  <meta property="og:title" content="Descargar Brano · Windows, macOS y Linux">
+  <meta property="og:description" content="Descarga la beta actual de Brano para Windows, macOS (Apple Silicon) y Linux x64, con tamaños de archivo y sumas SHA-256.">
   <meta property="og:image" content="https://onpu.dev/brano/img/brano-share.jpg">
   <meta property="og:url" content="https://onpu.dev/brano/es/download/">
   <link rel="alternate" hreflang="en" href="https://onpu.dev/brano/download/">
@@ -32,9 +32,47 @@
   <main class="downloads">
     <div class="wrap">
       <span class="badge">Beta</span>
-      <h1>La próxima beta está en camino.</h1>
-      <p class="lede">Ahora mismo no hay descarga. La beta anterior ya no se ofrece aquí y la próxima estará aquí cuando esté lista.</p>
-      <p><a class="btn primary" href="../">Mira lo que hace</a></p>
+      <h1>Descargar Brano</h1>
+      <p class="lede">Versión actual: <span class="release">Brano <span data-version>beta</span></span>. Brano es gratuito mientras esté en beta.</p>
+      <div class="files">
+        <div class="file">
+          <div>
+            <h3>Windows</h3>
+            <p class="req">Windows 10 y 11, x64. Microsoft Store lo instala y lo actualiza.</p>
+            <p class="req">La nueva beta llega a la Store cuando Microsoft la haya revisado. Hasta entonces la Store tiene la anterior, 0.7.1.</p>
+          </div>
+          <a class="btn primary" href="https://apps.microsoft.com/detail/9n48c2ch9b61">Obtener en Microsoft Store</a>
+        </div>
+        <div class="file" data-file="macos_arm64">
+          <div>
+            <h3>macOS</h3>
+            <p class="req">macOS 12 o posterior, Apple Silicon. Imagen de disco firmada y notarizada.</p>
+          </div>
+          <a class="btn primary" href="https://downloads.onpu.dev/brano/latest/Brano_arm64.dmg">Descargar .dmg</a>
+          <p class="meta" hidden>Archivo: <code data-name></code> · Tamaño: <span data-size></span><br>SHA-256: <code data-sha256></code></p>
+        </div>
+        <div class="file" data-file="linux_x64">
+          <div>
+            <h3>Linux</h3>
+            <p class="req">x64, glibc 2.35 o posterior y ALSA. Binario independiente.</p>
+          </div>
+          <a class="btn primary" href="https://downloads.onpu.dev/brano/latest/Brano_linux_x64.tar.gz">Descargar .tar.gz</a>
+          <p class="meta" hidden>Archivo: <code data-name></code> · Tamaño: <span data-size></span><br>SHA-256: <code data-sha256></code></p>
+        </div>
+      </div>
+
+      <h2>Instalación</h2>
+      <ul>
+        <li><strong>Windows:</strong> instala desde Microsoft Store; las actualizaciones también llegan por ahí.</li>
+        <li><strong>macOS:</strong> abre la imagen de disco y arrastra Brano a Aplicaciones. Los Mac con Intel no son compatibles.</li>
+        <li><strong>Linux:</strong> descomprime el archivo y ejecuta <code>brano</code>. No hay nada que instalar.</li>
+      </ul>
+
+      <h2>Verificar una descarga</h2>
+      <p>Compara la suma SHA-256 que aparece arriba con la del archivo descargado:</p>
+      <pre>shasum -a 256 Brano_*_arm64.dmg
+sha256sum Brano_*_linux_x64.tar.gz</pre>
+      <p>La misma información se publica como <a href="https://downloads.onpu.dev/brano/latest/latest.json">latest.json</a>.</p>
     </div>
   </main>
   <footer>
@@ -43,5 +81,6 @@
       <span><a href="../help/">Ayuda</a> · <a href="mailto:support@onpu.dev">Soporte</a> · <a href="https://onpu.dev/privacy.html">Política de privacidad</a> · <a href="../releases/">Notas de versión</a> · <a href="https://onpu.dev/">Onpu</a></span>
     </div>
   </footer>
+  <script src="../../download/download.js" defer></script>
 </body>
 </html>
