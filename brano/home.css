@@ -87,7 +87,7 @@
 
 .closing { text-align: center; padding: 8rem 0 6rem; }
 .closing h2 { margin-bottom: 1.75rem; }
-.closing .next { margin-inline: auto; }
+.closing .soon { margin: 0; font-size: 1.1rem; }
 .closing .platforms { margin-top: 1.5rem; }
 .home footer .wrap { display: grid; gap: 0.6rem; }
 
