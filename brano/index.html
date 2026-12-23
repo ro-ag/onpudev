@@ -3,167 +3,167 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Brano · Score-first music workstation</title>
-  <meta name="description" content="Brano is a desktop music workstation that starts from the score: one piece as engraved lanes, printed pages, a piano roll and an audio timeline.">
+  <title>Brano · The score editor you can talk to</title>
+  <meta name="description" content="Brano is a beta desktop editor for scores, MIDI and recorded takes. Ask an AI for a musical change and it edits the notation itself, in front of you.">
   <meta name="theme-color" content="#111820">
-  <meta property="og:title" content="Brano · Score-first music workstation">
-  <meta property="og:description" content="Brano is a desktop music workstation that starts from the score: one piece as engraved lanes, printed pages, a piano roll and an audio timeline.">
-  <meta property="og:image" content="https://onpu.dev/brano/img/brano-hero.webp">
+  <meta property="og:title" content="Brano · The score editor you can talk to">
+  <meta property="og:description" content="Brano is a beta desktop editor for scores, MIDI and recorded takes. Ask an AI for a musical change and it edits the notation itself, in front of you.">
+  <meta property="og:image" content="https://onpu.dev/brano/img/brano-share.jpg">
   <meta property="og:url" content="https://onpu.dev/brano/">
   <link rel="alternate" hreflang="en" href="https://onpu.dev/brano/">
   <link rel="alternate" hreflang="es" href="https://onpu.dev/brano/es/">
   <link rel="icon" type="image/svg+xml" href="img/brano-icon.svg">
+  <link rel="preload" href="fonts/academico.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="brano.css">
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body class="home">
   <header class="hero">
     <div class="wrap">
       <nav class="nav">
-        <a href="./"><img src="img/brano-lockup.svg" width="125" height="32" alt="Brano"></a>
+        <a href="./"><img src="img/brano-lockup.svg" width="125" height="37" alt="Brano"></a>
         <ul>
-          <li class="opt"><a href="#views">Features</a></li>
+          <li class="opt"><a href="#how">How it works</a></li>
           <li class="opt"><a href="#maestro">Maestro</a></li>
           <li><a href="help/">Help</a></li>
           <li><a href="download/">Download</a></li>
           <li><a href="es/" hreflang="es">Español</a></li>
         </ul>
       </nav>
-      <span class="badge">Beta</span>
-      <h1>The score <em>is</em> the session.</h1>
-      <p class="lede">Brano is a desktop music workstation that starts from the score. Write or import your music, then read it, print it, play it and mix it in one window. Maestro, its AI assistant, reads the score with you.</p>
-      <div class="cta">
-        <a class="btn primary" href="https://apps.microsoft.com/detail/9n48c2ch9b61">Get it from Microsoft Store</a>
-        <a class="btn" href="https://downloads.onpu.dev/brano/latest/Brano_arm64.dmg">Download for macOS</a>
-        <a class="btn" href="https://downloads.onpu.dev/brano/latest/Brano_linux_x64.tar.gz">Download for Linux</a>
-      </div>
-      <p class="platforms">Windows 10 and 11 · macOS 12 or newer (Apple Silicon) · Linux x64 · English and Spanish interface</p>
-    </div>
-    <div class="wide">
-      <div class="shot win"><img src="img/brano-hero.webp" srcset="img/brano-hero-1200.webp 1200w, img/brano-hero.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" fetchpriority="high" alt="Brano in the Midnight theme: a Mozart clarinet quintet as five engraved lanes, each with its own colour, instrument, level and pan"></div>
-    </div>
-  </header>
-  <main>
-    <section class="view" id="views">
-      <div class="wide copy">
-        <div>
-          <h2>One piece, four views.</h2>
-        </div>
-        <p>Score, Page, MIDI and Audio sit side by side in the toolbar. They all show the same music, so a note you change in one has changed in the others.</p>
-      </div>
-    </section>
-    <section class="view" id="write">
-      <div class="wide copy">
-        <div>
-          <p class="eyebrow">Write</p>
-          <h2>The tools come to the notes.</h2>
-        </div>
-        <p>Pick up the pencil and a small bar floats over the score: durations, accidentals, tuplets, dynamics, articulations and lyrics. Put it down and the music has the window to itself.</p>
-      </div>
-      <div class="wide"><div class="shot win write"><img src="img/brano-write.webp" srcset="img/brano-write-1200.webp 1200w, img/brano-write.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="Note tools floating over the voice and piano score of Après un rêve, with the first sung note selected"></div></div>
-    </section>
-    <section class="view" id="midi">
-      <div class="wide copy">
-        <div>
-          <p class="eyebrow">MIDI</p>
-          <h2>A piano roll that writes notation.</h2>
-        </div>
-        <p>Move, stretch and add notes on a grid, triplets included, with the other tracks in view behind. Every change goes back into the score as one undo step.</p>
-      </div>
-      <div class="wide"><div class="shot win midi"><img src="img/brano-midi.webp" srcset="img/brano-midi-1200.webp 1200w, img/brano-midi.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="MIDI view: the clarinet part as blue bars over the other four tracks, with the sounding notes lit on the keyboard"></div></div>
-    </section>
-    <section class="view" id="audio">
-      <div class="wide copy">
-        <div>
-          <p class="eyebrow">Audio</p>
-          <h2>Recorded sound beside the written part.</h2>
-        </div>
-        <p>Bring WAV, AIFF or FLAC files onto the same bars as the score. Trim, fade and split clips, and draw volume and pan lines over any track.</p>
-      </div>
-      <div class="wide"><div class="shot win audio"><img src="img/brano-audio.webp" srcset="img/brano-audio-1200.webp 1200w, img/brano-audio.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="Audio view: the voice and piano score tracks above six audio tracks with waveforms and volume lines"></div></div>
-    </section>
-    <section class="view" id="page">
-      <div class="wide copy">
-        <div>
-          <p class="eyebrow">Page</p>
-          <h2>Engraving ready for the stand.</h2>
-        </div>
-        <p>Set paper, margins, notation size and breaks, then export PDF, SVG, PNG or TIFF. The music also leaves as MusicXML, MIDI or ABC.</p>
-      </div>
-      <div class="wide"><div class="shot win page"><img src="img/brano-page.webp" srcset="img/brano-page-1200.webp 1200w, img/brano-page.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="Page view in the Daylight theme: the first page of Après un rêve with its page settings"></div></div>
-    </section>
-    <section class="view" id="maestro">
-      <div class="wide copy">
-        <div>
-          <p class="eyebrow">Maestro</p>
-          <h2>Ask why the harmony works.</h2>
-        </div>
-        <p>Maestro reads the notation itself, so it can name the chords, follow the bass and check the voice leading bar by bar. Ask for a change and it edits the score; you can undo it. It works with an AI provider you configure, or with a local model so nothing leaves your computer.</p>
-      </div>
-      <div class="wide"><div class="shot win maestro"><img src="img/brano-maestro.webp" srcset="img/brano-maestro-1200.webp 1200w, img/brano-maestro.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1257" loading="lazy" alt="Maestro explaining the harmony of bars 1 to 9 beside the score of Après un rêve"></div></div>
-    </section>
-    <section class="details" id="drawer">
-      <div class="wide"><h2>Everything else is one drawer away.</h2></div>
-      <div class="wide">
-        <div class="panels">
-          <figure class="mixer">
-            <div class="shot"><img src="img/brano-mixer.webp" width="1216" height="756" loading="lazy" alt="The mixer: a master strip and five channel strips with pan knobs and faders"></div>
-            <figcaption><h3>Mixer</h3><p>Knobs, faders and meters in each track’s colour, with effects on every strip and on the master.</p></figcaption>
-          </figure>
-          <figure class="performer">
-            <div class="shot"><img src="img/brano-performer.webp" width="1944" height="780" loading="lazy" alt="The Performer: an expression dial surrounded by the nine parts of the interpretation"></div>
-            <figcaption><h3>Performer</h3><p>Choose how the piece should be played. Dynamics, pedal, phrasing and timing are drawn from the notation, and you set how much.</p></figcaption>
-          </figure>
-          <figure class="sounds">
-            <div class="shot"><img src="img/brano-sounds.webp" width="3184" height="720" loading="lazy" alt="The Sounds map: five tracks linked to General MIDI, beside instruments grouped by family"></div>
-            <figcaption><h3>Sounds</h3><p>See what plays each track. Use the built-in General MIDI sounds or host your own VST3 instruments, each in its own process.</p></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-    <section class="themes" id="themes">
-      <div class="wide"><h2>Four themes. Two dark, two light.</h2></div>
-      <fieldset class="wide">
-        <legend>Theme</legend>
-        <input type="radio" name="theme" id="t-midnight"><label for="t-midnight">Midnight</label>
-        <input type="radio" name="theme" id="t-studio-dark"><label for="t-studio-dark">Studio Dark</label>
-        <input type="radio" name="theme" id="t-daylight"><label for="t-daylight">Daylight</label>
-        <input type="radio" name="theme" id="t-yelcho" checked><label for="t-yelcho">Yelcho</label>
-        <div class="stack">
-          <div class="shot win t-midnight"><img src="img/brano-hero.webp" srcset="img/brano-hero-1200.webp 1200w, img/brano-hero.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="Theme Midnight"></div>
-          <div class="shot win t-studio-dark"><img src="img/brano-theme-studio-dark.webp" srcset="img/brano-theme-studio-dark-1200.webp 1200w, img/brano-theme-studio-dark.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="Theme Studio Dark"></div>
-          <div class="shot win t-daylight"><img src="img/brano-theme-daylight.webp" srcset="img/brano-theme-daylight-1200.webp 1200w, img/brano-theme-daylight.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="Theme Daylight"></div>
-          <div class="shot win t-yelcho"><img src="img/brano-theme-yelcho.webp" srcset="img/brano-theme-yelcho-1200.webp 1200w, img/brano-theme-yelcho.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1458" loading="lazy" alt="Theme Yelcho"></div>
-        </div>
-      </fieldset>
-    </section>
-    <section class="grid">
-      <div class="wrap">
-        <h2>Built to stay out of your way</h2>
-        <div class="cards">
-          <div class="card"><h3>No account, no cloud</h3><p>Brano stores nothing in the cloud and has no analytics or telemetry.</p></div>
-          <div class="card"><h3>Plain text underneath</h3><p>The score is ABC notation you can read and edit. Diagnostics point at the exact line and history lets you step back.</p></div>
-          <div class="card"><h3>Crash-contained plug-ins</h3><p>VST3 instruments and effects run isolated from the app and from each other.</p></div>
-          <div class="card"><h3>Freeze and export</h3><p>Freeze parts to audio and export WAV or FLAC, as a mix or as stems.</p></div>
-        </div>
-      </div>
-    </section>
-    <section class="closing" id="download">
-      <div class="wrap">
-        <h2>Start from the score.</h2>
+      <div class="intro">
+        <span class="badge">Beta</span>
+        <h1>Tell the score what <em>you want.</em></h1>
+        <p class="lede">Brano is a small editor for scores, MIDI and recorded takes. Its real strength is AI editing: you ask for a musical change, and the notes change in front of you.</p>
         <div class="cta">
           <a class="btn primary" href="https://apps.microsoft.com/detail/9n48c2ch9b61">Get it from Microsoft Store</a>
           <a class="btn" href="https://downloads.onpu.dev/brano/latest/Brano_arm64.dmg">Download for macOS</a>
           <a class="btn" href="https://downloads.onpu.dev/brano/latest/Brano_linux_x64.tar.gz">Download for Linux</a>
         </div>
-        <p class="platforms"><a href="download/">All downloads and checksums</a></p>
+        <p class="next"><strong>This page shows the next beta.</strong> Today’s download, 0.7.1-beta.1, has the earlier interface and Maestro, but not agent control over MCP.</p>
+      </div>
+    </div>
+    <figure class="wide proof">
+      <p class="ask"><span aria-hidden="true">❯</span> Arrange this lullaby for voice and string quartet. Leave the voice as it is, and give the piano part to two violins, viola and cello.</p>
+      <div class="compare shot">
+        <img src="img/brano-song-before.webp" srcset="img/brano-song-before-1200.webp 1200w, img/brano-song-before.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1455" fetchpriority="high" alt="Brano showing Brahms’s lullaby for voice and piano, two tracks">
+        <div class="top"><img src="img/brano-song-after.webp" srcset="img/brano-song-after-1200.webp 1200w, img/brano-song-after.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1455" fetchpriority="high" alt="The same lullaby in Brano for voice, two violins, viola and cello, five tracks"></div>
+        <span class="tag b" aria-hidden="true">Before</span><span class="tag a" aria-hidden="true">After</span>
+        <span class="head" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag between the score before and after the request">
+      </div>
+      <figcaption>Brahms, <i>Wiegenlied</i>, before and after that one request. Drag the playhead.</figcaption>
+    </figure>
+  </header>
+  <main>
+    <div class="paper">
+      <section class="wide how" id="how">
+        <div class="say">
+          <h2>One request, a hundred seconds.</h2>
+          <p>We opened the song in Brano, started Claude Code in a terminal and typed the request. This is its own report. Every note went into the open score through Brano’s tools, and the voice part stayed as Brahms wrote it.</p>
+          <dl>
+            <div><dt>It reads the notation</dt><dd>Not a picture and not a recording. The score is text, so an AI sees every pitch, slur, dynamic and syllable.</dd></div>
+            <div><dt>It checks its own work</dt><dd>Brano compiles each change and can hand back the engraved page, so the AI can look for collisions before it says it is done.</dd></div>
+            <div><dt>You stay in charge</dt><dd>Each edit is a step you can undo. Agents can only edit when you switch that on.</dd></div>
+          </dl>
+        </div>
+        <div class="shot term"><img src="img/brano-terminal.webp" width="1290" height="1080" loading="lazy" alt="Terminal: Claude Code reports how it shared the piano part between two violins, viola and cello, in 1 minute 40 seconds"></div>
+      </section>
+      <section class="wide more">
+        <div class="say"><h2>Then we kept going.</h2><p>In another session with the same song, Claude added an alto under the melody with both verses of text, named the singers and corrected the title. This is the page Brano engraved.</p></div>
+        <div class="shot sheet"><img src="img/brano-sheet.webp" width="1200" height="1697" loading="lazy" alt="The engraved first page: the lullaby for soprano, alto and string quartet, ready to print"></div>
+      </section>
+    </div>
+    <section class="band" id="maestro">
+      <div class="wide split">
+        <h2>Or ask without leaving the window.</h2>
+        <p>Maestro is the assistant inside Brano. Ask why a harmony works, or ask for a change and keep it or roll it back. It uses the AI provider you choose with your own key, or a model you run with Ollama.</p>
+      </div>
+      <div class="wide"><div class="shot win right"><img src="img/brano-maestro.webp" srcset="img/brano-maestro-1200.webp 1200w, img/brano-maestro.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1257" loading="lazy" alt="Maestro explaining the harmony of bars 1 to 9 beside the score of Après un rêve"></div>
+        <dl class="pair">
+          <div><dt>Arrange or Quick edit</dt><dd>With Claude, send big jobs to a stronger model and small ones to a faster one.</dd></div>
+          <div><dt>A spending limit</dt><dd>Set what a session may cost. Maestro stops there and keeps the work done so far.</dd></div>
+        </dl></div>
+    </section>
+    <section class="band" id="views">
+      <div class="wide split">
+        <h2>One piece, four views.</h2>
+        <p>Everything the AI writes is ordinary music you can edit by hand. A note changed in one view has changed in the others.</p>
+      </div>
+      <fieldset class="wide views">
+        <legend>View</legend>
+        <input type="radio" name="view" id="v-score" checked><label for="v-score">Score</label>
+        <input type="radio" name="view" id="v-page"><label for="v-page">Page</label>
+        <input type="radio" name="view" id="v-midi"><label for="v-midi">MIDI</label>
+        <input type="radio" name="view" id="v-audio"><label for="v-audio">Audio</label>
+        <div class="stack">
+          <figure class="v-score"><figcaption>Every part in its own lane, with its level, pan and instrument beside it. Pick up the pencil and the note tools float over the music.</figcaption><div class="shot win mid"><img src="img/brano-write.webp" srcset="img/brano-write-1200.webp 1200w, img/brano-write.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1455" loading="lazy" alt="Score view with the note tools open over the soprano, alto and string parts"></div></figure>
+          <figure class="v-page"><figcaption>Engraved pages for the music stand. Export PDF, SVG, PNG or TIFF, or take the music away as MusicXML, MIDI or ABC.</figcaption><div class="shot win mid"><img src="img/brano-page.webp" srcset="img/brano-page-1200.webp 1200w, img/brano-page.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1455" loading="lazy" alt="Page view of the lullaby in the Daylight theme"></div></figure>
+          <figure class="v-midi"><figcaption>A piano roll that writes notation. Move, stretch and add notes, with the other tracks in view behind.</figcaption><div class="shot win"><img src="img/brano-midi.webp" srcset="img/brano-midi-1200.webp 1200w, img/brano-midi.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1455" loading="lazy" alt="MIDI view: the parts as coloured bars on a piano roll"></div></figure>
+          <figure class="v-audio"><figcaption>Record or import takes under the written parts. Trim, fade and split them, and draw volume and pan lines.</figcaption><div class="shot win"><img src="img/brano-audio.webp" srcset="img/brano-audio-1200.webp 1200w, img/brano-audio.webp 2400w" sizes="(min-width: 90rem) 86rem, 96vw" width="2400" height="1455" loading="lazy" alt="Audio view: five score tracks above three recorded takes with waveforms and a volume line"></div></figure>
+        </div>
+      </fieldset>
+    </section>
+    <section class="band" id="sound">
+      <div class="wide"><h2>Hear it properly.</h2></div>
+      <div class="wide panels">
+        <figure class="performer">
+          <div class="shot"><img src="img/brano-performer.webp" width="2000" height="500" loading="lazy" alt="The Performer: nine playing styles beside an expression dial"></div>
+          <figcaption><h3>Performer</h3><p>Choose a style and how much expression you want. Dynamics, phrasing and timing come from the notation.</p></figcaption>
+        </figure>
+        <figure class="mixer">
+          <div class="shot"><img src="img/brano-mixer.webp" width="1400" height="789" loading="lazy" alt="The Mixer: a master strip and six channel strips"></div>
+          <figcaption><h3>Mixer</h3><p>Faders, pan and meters in each track’s colour, with effects on every strip and on the master.</p></figcaption>
+        </figure>
+        <figure class="instruments">
+          <div class="shot"><img src="img/brano-instruments.webp" width="2400" height="600" loading="lazy" alt="The Instruments map: six tracks linked to General MIDI beside the instrument families"></div>
+          <figcaption><h3>Instruments</h3><p>See what plays each track. Use the built-in General MIDI sounds or your own VST3 instruments.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="band" id="themes">
+      <div class="wide split"><h2>Four themes, one score.</h2><p>Midnight, Studio Dark, Daylight and Yelcho.</p></div>
+      <div class="wide"><div class="shot strips" role="img" aria-label="The same Brano window cut into four strips: Midnight, Studio Dark, Daylight and Yelcho">
+        <img src="img/brano-theme-midnight.webp" width="1800" height="1091" loading="lazy" alt="">
+        <img src="img/brano-theme-studio-dark.webp" width="1800" height="1091" loading="lazy" alt="">
+        <img src="img/brano-theme-daylight.webp" width="1800" height="1091" loading="lazy" alt="">
+        <img src="img/brano-theme-yelcho.webp" width="1800" height="1091" loading="lazy" alt="">
+      </div></div>
+    </section>
+    <section class="band facts">
+      <div class="wide"><h2>Small on purpose.</h2>
+        <dl>
+          <div><dt>No account</dt><dd>Brano stores nothing in the cloud and has no analytics or telemetry. The score goes to an AI only when you connect one.</dd></div>
+          <div><dt>Plain text underneath</dt><dd>The score is ABC notation you can read, edit and keep. Older versions stay in the history.</dd></div>
+          <div><dt>Contained plug-ins</dt><dd>VST3 instruments and effects run in their own processes, apart from the app.</dd></div>
+          <div><dt>Still a beta</dt><dd>It is early, made by one person, and free while it is in beta. Expect rough edges, and please report them.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="closing" id="download">
+      <div class="wrap">
+        <h2>Try the beta.</h2>
+        <div class="cta">
+          <a class="btn primary" href="https://apps.microsoft.com/detail/9n48c2ch9b61">Get it from Microsoft Store</a>
+          <a class="btn" href="https://downloads.onpu.dev/brano/latest/Brano_arm64.dmg">Download for macOS</a>
+          <a class="btn" href="https://downloads.onpu.dev/brano/latest/Brano_linux_x64.tar.gz">Download for Linux</a>
+        </div>
+        <p class="next"><strong>This page shows the next beta.</strong> Today’s download, 0.7.1-beta.1, has the earlier interface and Maestro, but not agent control over MCP.</p>
+        <p class="platforms">Windows 10 and 11 · macOS 12 or newer (Apple Silicon) · Linux x64 · English and Spanish interface<br><a href="download/">All downloads and checksums</a></p>
       </div>
     </section>
   </main>
   <footer>
     <div class="wrap">
-      <span>© 2026 Onpu. Brano is a trademark of its author. VST is a trademark of Steinberg Media Technologies GmbH.</span>
+      <span>Score: Johannes Brahms, <i>Wiegenlied</i>, Op. 49 No. 4, from the <a href="https://github.com/OpenScore/Lieder">OpenScore Lieder Corpus</a> (CC0). Arrangements by Claude in Brano.</span>
+      <span>© 2026 Onpu. Brano is a trademark of its author. VST is a trademark of Steinberg Media Technologies GmbH. Claude is a trademark of Anthropic, PBC.</span>
       <span><a href="help/">Help</a> · <a href="mailto:support@onpu.dev">Support</a> · <a href="https://onpu.dev/privacy.html">Privacy policy</a> · <a href="releases/">Release notes</a> · <a href="https://onpu.dev/">Onpu</a></span>
     </div>
   </footer>
+  <script>
+    document.querySelectorAll('.compare input').forEach(function (r) {
+      var set = function () { r.parentNode.style.setProperty('--at', r.value + '%'); };
+      r.addEventListener('input', set); set();
+    });
+  </script>
 </body>
 </html>

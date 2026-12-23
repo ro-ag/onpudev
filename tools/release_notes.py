@@ -164,7 +164,7 @@ def render_page(lang: str, releases: list[dict]) -> str:
   <meta name="theme-color" content="#111820">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{description}">
-  <meta property="og:image" content="https://onpu.dev/brano/img/brano-hero.webp">
+  <meta property="og:image" content="https://onpu.dev/brano/img/brano-share.jpg">
   <meta property="og:url" content="{cfg["url"]}">
   <link rel="alternate" hreflang="en" href="https://onpu.dev/brano/releases/">
   <link rel="alternate" hreflang="es" href="https://onpu.dev/brano/es/releases/">
@@ -177,7 +177,7 @@ def render_page(lang: str, releases: list[dict]) -> str:
   <header>
     <div class="wrap">
       <nav class="nav">
-        <a href="../"><img src="{up}img/brano-lockup.svg" width="125" height="32" alt="Brano"></a>
+        <a href="../"><img src="{up}img/brano-lockup.svg" width="125" height="37" alt="Brano"></a>
         <ul>
 {nav}
           <li><a href="{other_href}" hreflang="{other_lang}">{other_label}</a></li>
