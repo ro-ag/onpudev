@@ -24,6 +24,7 @@
         <a href="../"><img src="../../img/brano-lockup.svg" width="125" height="37" alt="Brano"></a>
         <ul>
           <li><a href="../">Brano</a></li>
+          <li><a href="../download/">Descargar</a></li>
           <li><a href="../help/">Ayuda</a></li>
           <li><a href="../../releases/" hreflang="en">English</a></li>
         </ul>
@@ -33,9 +34,158 @@
   <main class="notes">
     <div class="wrap">
       <h1>Notas de versión</h1>
-      <p class="lede">Qué cambió en cada versión de Brano, de la más reciente a la más antigua. Las notas se publican en inglés.</p>
+      <p class="lede">Qué cambió en cada versión de Brano, de la más reciente a la más antigua. Las notas se publican en inglés. La versión actual está en la <a href="../download/">página de descargas</a>.</p>
+      <section class="release" id="v0.8.0-beta.1">
+        <h2><a href="#v0.8.0-beta.1">0.8.0-beta.1</a> <span class="badge">Actual</span> <time datetime="2026-12-23">2026-12-23</time></h2>
+        <h3>Añadido</h3>
+        <ul>
+          <li>Maestro takes on long arrangements: a request may now take up to 80 steps instead of 12, ends early when it keeps repeating itself, and a busy Claude service is asked again instead of ending the job.</li>
+          <li>A switch over Maestro's prompt, with Claude: Arrange thinks the music through on the main model, Quick edit sends small changes to a faster, cheaper one. Settings ▸ Maestro chooses both models and how deeply Arrange thinks.</li>
+          <li>Maestro's spending limit also stops a job that is running, after the step it is on. The changes made so far are kept, back to the last version of the score that compiles.</li>
+          <li>New interface: every track has a record key in every view, folded or not. Its circle is red on the one track the next recording goes to, which is the one the MIDI keyboard plays; the whole key is red while it records. A second press turns it off, so no track is set to record; Record sets it again. Only this key changes that: a click elsewhere on a header just selects the track.</li>
+          <li>Quantize beside the Record key: the value recorded notes snap to is on show and a click changes it, half notes included. The grid starts again at every bar, so a half or quarter grid finds each downbeat in any meter.</li>
+          <li>Settings ▸ Audio &amp; MIDI lists the MIDI keyboards: which are connected, a light and the last key as they play, and a check to leave one out.</li>
+          <li>One recording track for every view, the Audio view included: the Record key records where the red circle is. A new track, score or audio, gets it. Before, Record in the Audio view chose an audio track or made one.</li>
+          <li>A score track's menu is the same in the Audio view as elsewhere, one track is always shown selected, and the toolbar's Mixer key is about the Mixer only.</li>
+          <li>Every view has the Audio view's track card: the same keys, effects, level, pan and meter in the same places, with the track's own picture. A track folds to one row in all of them at once, from the chevron before its name, its menu or the Tracks header, and the song remembers it.</li>
+          <li>A folded track in the Score view is one thin, pale line on the score's paper, with gaps where it rests. It stays still as it plays; the meter in the track's header, now easier to read on a folded track, shows it sounding.</li>
+          <li>A recorded take is written more cleanly: keys of a chord start and end together, a finger slow to leave no longer makes a second voice, and the rests left by replaced notes are joined.</li>
+          <li>Recording from a MIDI keyboard shows the notes as they are played, with the hand's own timing, on the track's staves, in its MIDI lane, in the piano roll and in the Audio view, until the notation takes their place.</li>
+          <li>A MIDI keyboard is heard as it is played: a key sounds until it is let go, as loud as it was pressed, and the sustain pedal holds it.</li>
+          <li>A recorded note keeps the length it was held for, to the nearest value of the grid, also under the notes played after it: a held bass gets a voice of its own instead of ending at the next note.</li>
+          <li>Held notes the score cannot express as they were played are shortened, with a notice, instead of leaving the whole take out. A take the score still refuses is kept and written as soon as it can be.</li>
+          <li>MIDI view in the new interface, next to Score and Page: a piano roll of one track over the others. Notes can be moved, stretched, added and deleted on a grid, triplet grids included, and each change is written to the ABC as one undo step.</li>
+          <li>The new interface puts the music first: the score fills its place and picks the size that fits, rows never cut a note, Score, Page and MIDI stand in the middle of the toolbar, and a first window opens without the code or a red error.</li>
+          <li>Pages nobody has sized pick the notation size that fills the paper well. The opening song goes from six half-empty pages to four.</li>
+          <li>History says what each version changed: which bars of which track, the lyrics, the playing, the page or the sounds.</li>
+          <li>A click on a note marks where it is written, in the ABC and in the MusicXML, and takes both views there.</li>
+          <li>Midnight in the new interface is near neutral with one accent, so colour belongs to the tracks. Outlines give way to tone and space; the mixer keeps its knobs and faders. The note tools, articulations, dynamics and time signatures included, are all on the floating bar. Channels and banks is now Instruments, and a track is called a track everywhere.</li>
+          <li>"Add track" under the last track offers 32 instruments by family. The new track comes with its clefs, its sound, a free channel and a rest in every bar, as one undo step; "Remove track" is in a track's right-click menu.</li>
+          <li>Lyrics flow like in notation programs: Space or Tab goes to the next sung note, passing rests; a hyphen keeps the word going; Shift+Tab or Backspace in an empty field goes back; Option+↑↓ changes the verse. A note's own syllable shows when the field comes to it.</li>
+          <li>"Play from here" on a note's right-click menu.</li>
+          <li>The triplet key on the writing bar opens the tuplets, 2 to 7, the way the dynamics key opens the dynamics.</li>
+          <li>On a Mac the window's title bar and the toolbar are one row: the close, minimise and zoom buttons sit at the start of the toolbar, which moves the window from its empty places and zooms it on a double click.</li>
+          <li>The playback position is a real bar again, under the toolbar's keys, with a knob to grab.</li>
+          <li>A Lyrics key on the writing bar, like Finale's Lyrics tool: while it is on, a click on a note types under it; Space or Tab goes on, a hyphen splits a word, <code>_</code> holds a note, and words pasted at once flow onto the following notes as one undo step.</li>
+          <li>The writing bar groups marks the way Finale does: Articulations and ornaments (accents, fermata, arpeggio, trill, mordent, turn, grace note), Expressions (dynamics, words above or below, tempo) and Smart shapes (crescendo, diminuendo, glissando); chord symbols and fingering stay with the text.</li>
+          <li>MIDI recording: with the Record key on, playing records the MIDI keyboard into the chosen track; when playback stops the take is snapped to sixteenths and written there, in place of the notes it played over, as one undo step. A MIDI keyboard is also heard in the chosen track's sound when nothing is being written or recorded.</li>
+          <li>MIDI keyboards: with a note chosen in Write, each key played is written after it at the chosen duration, and keys played together make a chord. Every keyboard plugged in is listened to, also one plugged in later.</li>
+          <li>On a Mac, Control+click opens every right-click menu, in every window.</li>
+          <li>Right-click over the score always opens its menu. Outside writing it has the zoom and "Edit notes"; on a note while writing it has what matters there: delete, enharmonic spelling, tuplets from duplet to septuplet, double dot, grace note, glissando, arpeggio, chord symbols, words above or below, tempo, fingering and lyrics, and the zoom.</li>
+          <li>A Document tab beside Maestro holds the title, subtitle, composer, lyricist, arranger and copyright, with a preview of how the first page heads the piece. They live in the ABC header and are printed on the first page; "Improve with Maestro" asks Maestro to correct and complete them.</li>
+          <li>Bars can be copied, cut and pasted from the bar ruler (its right-click menu, or ⌘C, ⌘X and ⌘V on selected bars); a cut leaves rests.</li>
+          <li>Transpose selected bars, or the whole piece with its key, by an interval from the bar ruler's menu.</li>
+          <li>Repeats, first and second endings, double and final barlines, segno, coda, D.C., D.S. al Coda, Fine and To Coda from the bar ruler's menu; playback follows them.</li>
+          <li>Right-click zooms in Score, also while writing, and in Page, where it also fits the page to the width or the window.</li>
+          <li>Performer's expression handle is larger, grows under the pointer and can be dragged round its ring.</li>
+          <li>The toolbar's right-click menu can save the current order as yours, go back to it, or go back to Brano's; View &gt; Reset Layout restores yours.</li>
+          <li>Writing feels quicker: a written note shows at once, and the edit, its ABC and the compile behind each click take about 30 ms in development builds instead of 200 ms.</li>
+          <li>Writing, a click above or below a note of the value being written adds that pitch to it as a chord, as in Noteflight; a click with another value still rewrites the rhythm.</li>
+          <li>A bar is deleted with the "−" at the left of its cell in the bar ruler; with bars selected, the "−" or Delete takes them all, as one undo step.</li>
+          <li>A click on a track's icon opens its colors and icons again, and "Add track" opens its instruments: both only opened in captures.</li>
+          <li>Tracks take their colors from one palette of twelve, even in strength and made for the four themes. Maestro and MCP agents can add and remove tracks and set a track's color and icon.</li>
+          <li>Writing goes on past the last bar: the next letter, or a click in the bar drawn after the end, adds a bar with the note in it, as one undo step. The bar ruler has a "+" at the end and between bars, also while writing. Adding a bar after a piece that ends in a double bar works, and the double bar moves to the new end.</li>
+          <li>In the MIDI view the keys light up in each track's color as the score plays, and the notes shine where the playhead strikes them.</li>
+          <li>Instruments is a map: each track tied to what plays it, its MIDI channel on the link, and clashes shown there. Beside it, the 128 General MIDI sounds by family with icons, heard as they are picked, or the plug-in's window and presets.</li>
+          <li>The track column folds to a slim one with each track's color, icon, mute, solo and level. Every track has an instrument icon, picked from its name or its sound; click it to choose another of 29, or one of 20 colors. Both are saved with the session. Icons from game-icons.net (CC BY 3.0).</li>
+          <li>The Performer is drawn, not filled in: each style is a small molecule that moves the way it plays, Expression is a large nucleus, and the nine parts of the interpretation are cells around it. Below, four bars show what the player will do with the current settings. Drawings rest while the score plays and with Reduce motion. The Agents panel is reordered, and headings, fields and dialogs now use the same typeface as the rest.</li>
+          <li>Agents and Maestro can review the installed plug-ins (<code>list_plugins</code>) and ask to turn some off or back on (<code>set_plugins_enabled</code>). A window shows each one with its reason and you decide; a setting in General skips the question. Nothing is deleted, and a plug-in the open score uses stays on.</li>
+          <li><code>render_page</code> shows one system close up (<code>system</code>, <code>side</code>) and lists what an engraver would fix (<code>to_improve</code>), so Maestro can fix a page and look again.</li>
+          <li>Four themes instead of six, two dark and two light: Midnight, Studio Dark, Daylight and Yelcho. Graphite opens as Midnight and Platinum as Daylight. In the new interface the light ones have white cards and fields on a darker chassis, and every theme has one accent.</li>
+          <li>Any Studio track can be shown as MIDI bars instead of staves.</li>
+          <li>Velocity, timing and sounding length of single notes, edited in the piano roll or written as <code>%%brano-note</code> lines in the ABC.</li>
+          <li>Page layout lines for Maestro, MCP clients and hand editing: <code>%%brano-system-starts</code>, <code>%%brano-note-spacing</code>, <code>%%staffsep</code>, <code>%%sysstaffsep</code> and <code>%%brano-hide-empty-staves</code>. <code>render_page</code> can try layout lines without writing them, and can answer with the facts only.</li>
+          <li>Instruments pane, a tab beside the Mixer (View ▸ Panels ▸ Instruments): one row per part with its sound source, General MIDI program, score MIDI channel and wiring. Parts that share a MIDI channel are marked on their row and counted above the table, so the shared channels of a notation export can be fixed in one place. Existing layouts gain the tab without being reset.</li>
+          <li>Parts can be reordered by dragging a row by its name in the Instruments pane. The new order is score content: it is written to the source's <code>%%score</code> line (added when the source has none), so the page, the mixer and the exported MusicXML follow it. Each part keeps its notes, its sound, its wiring and its mixer settings; brackets and bar-line connectors keep spanning the same staff positions.</li>
+        </ul>
+        <h3>Cambiado</h3>
+        <ul>
+          <li>A new install opens in the new interface. One that already has a saved layout keeps the classic one; View ▸ New Interface switches.</li>
+          <li>In the new interface the chosen side of a switch is a fill, with no outline: Arrange and Quick edit, Maestro's backend, Tracks and Banks.</li>
+          <li>The value recorded notes snap to stays beside Record in the smallest window; the pencil moves to the » menu instead.</li>
+          <li>Maestro uses Claude Opus 5.6 unless you chose another model, and Claude Sonnet 5.6 for quick edits. Claude models saved with the old reply limit get 64,000 tokens, as thinking counts toward it.</li>
+          <li>With Claude, the steps of one Maestro request reuse what was already sent through the provider's prompt cache, which costs a small part of sending it again. The cost shown counts what is written to that cache too.</li>
+          <li>When a connection drops in the middle of a Maestro job, the changes made so far are kept if the score compiles, with the usual card to roll them back. Before, they were lost.</li>
+          <li>The interface no longer hitches once a second: the power-mode check and plug-in fingerprinting moved off the frame path. Turning a Score page, zooming it or switching theme reuses the laid-out score instead of engraving it again (about 8 times faster on a full song). During playback, frames follow the display's own clock only, for a steadier cadence on high-refresh and variable-refresh screens.</li>
+          <li>Applying a source change no longer restarts every plug-in: the running plug-in processes are kept and only fed the new notes, and the new audio is swapped in as soon as it is ready instead of on the next background poll.</li>
+          <li>A track's sound menu lists every instrument plug-in, so a plug-in no longer needs a bank to reach a track. The instrument list shows each product once, with a key per format where it ships several, instead of a nested menu.</li>
+          <li>A bank made on a General MIDI track now starts; it was refused every time. Picking another sound for a track that is alone in a bank asks whether to delete the bank instead of failing, a plug-in that does not start shows the reason, and the status bar shows the actual error instead of "File error".</li>
+          <li>New interface: the note tools float over the score and show only while writing; sounds, channels and banks are only in the lower panel (the Track tab is gone); buttons, fields and read-only values look the same in every panel.</li>
+          <li>Move to native-rack v0.12.0 and native-score v0.9.0, and raise the minimum and pinned Rust version to 1.100.1, as both require. native-score 0.9 brings much faster layout and painting. A plug-in editor whose worker process could not be confirmed closed is now reported as stopped instead of being kept open.</li>
+          <li>The track sound menu keeps to the basics: sound details, presets, General MIDI, banks, the instruments other parts of the score already use, and "Configure in Instruments…", which opens the Instruments pane on that part's row. The plug-in catalog, the General MIDI program list, the MIDI channel list and the plug-in management commands live in the pane, so the menu no longer holds a scrolling list inside a scrolling menu.</li>
+          <li>The Instruments and Banks dialogs are now part of the Instruments pane. A Parts | Banks switch at the top of the pane swaps the part table for the bank list and the selected bank's channel table; the selected part's native editor, presets, retry and instrument mapping sit under the part table. View ▸ Instruments… and View ▸ Banks… bring the pane forward on the matching view. Only the channel/output mapping of a single plug-in instance still opens a window, because it is an edit with its own Apply and Cancel.</li>
+          <li>The Program column of the Instruments pane shows the General MIDI program the score declares, numbered as in the list it opens ("52  Choir Aahs"), instead of the part's own instrument name. A percussion part reads "Percussion".</li>
+          <li>With the loop on and an audio track armed, recording keeps only what is played inside the loop (punch in and out).</li>
+          <li>Exported audio follows the playback tempo you hear. A MIDI file still has the written tempo.</li>
+          <li>Maestro asks before an export replaces a file. A name typed in a save window keeps its extension, and Brano asks when adding one would replace a file.</li>
+          <li>A freeze also counts what feeds it: changing a note effect, an effect's line or the part that feeds it drops the frozen audio. Tracks frozen by an earlier version play live until they are frozen again.</li>
+          <li>The Performer follows the page more closely, so some pieces sound different: repeat marks and tempos hold in every pass, a crescendo grows to the next dynamic, sf and fp are for one note, swing starts again at each bar, additive meters and the second beat of 6/8 have their accents, jazz knows 6/8, 9/8 and 12/8, and Expression also shapes the written pedal.</li>
+          <li>Songs with note effects, lines on parts or effects that hear notes are refused by older versions of Brano, which would have dropped them silently.</li>
+          <li>Brano listens to its MIDI keyboards also while its window is hidden, and uses little processor time there.</li>
+          <li>Save says which frozen tracks could not be stored. Frozen audio above 96 kHz cannot be, and those tracks reopen unfrozen.</li>
+          <li>In Maestro's replies only web links open, and they show where they lead.</li>
+          <li>A track in a sound bank with one shared output no longer offers level, pan or effect lines, which did nothing there. Lines already drawn are kept.</li>
+        </ul>
+        <h3>Eliminado</h3>
+        <ul>
+          <li>Built-in local models are gone from Maestro, with their settings. Ollama stays among the providers for models on your own computer. Settings that had one chosen keep every key and model, and Anthropic is the provider a new install starts with.</li>
+        </ul>
+        <h3>Corregido</h3>
+        <ul>
+          <li>Agents: a wrongly named input is refused by every MCP tool, with the names the tool takes. Before, <code>validate_abc</code> given <code>abc</code> for <code>text</code> checked the open score and could answer "valid" for a text nobody had looked at. Maestro's <code>validate_abc</code> refuses text for the same reason.</li>
+          <li>An opened score shows its own sounds and channels at once. The first tracks could show those of the score before it, and the rest no channel.</li>
+          <li>Importing MusicXML: a song out of a collection gets its own name, with the collection under it, and a movement goes under the name of its work. The poet, the arranger and the copyright go to their places in the Document tab; they no longer print, cut short or once per page, after the last system.</li>
+          <li>A singer has the microphone when the score calls the part something else, or has it play another sound: "Singstimme", or a Soprano that plays an oboe.</li>
+          <li>Developers: <code>BRANO_SCREENSHOT_QUIET=1</code> works on Windows.</li>
+          <li>The new interface's meters fall to silence when playback stops. They froze at their last level until something else redrew the window; a detached mixer did too.</li>
+          <li>The MIDI view shows the other tracks' notes in a clearer shade of their own colour; on the dark themes an orange track looked brown.</li>
+          <li>Page: Per system reads "Auto", not 0, while the page decides how many bars go on each system.</li>
+          <li>Linux: Brano builds again, and closing it on Wayland no longer crashes.</li>
+          <li>Linux: VST3 instruments and effects run, each in its own process as on macOS and Windows. Folders named in <code>VST3_PATH</code> are scanned too.</li>
+          <li>A MIDI keyboard plugged in while Brano is idle is found, one unplugged and plugged back in works again, and keys played while Brano is idle sound at once.</li>
+          <li>Linux and Windows: the last tooltips that named the Mac's ⌘ say Ctrl.</li>
+          <li>Audio Settings lists only the inputs Brano can open.</li>
+          <li>Recording from a keyboard: takes over repeats, in a loop, after an upbeat or on a transposing track land on the right notes and bars; a key still held at Stop is kept; a take stays with its track and document when either changes, a new take no longer replaces one the score refused, and closing a song asks before losing one. Barlines on the track being recorded match the others.</li>
+          <li>Recording audio: a take can be recovered until its song is saved, inputs beyond the first pair work on Linux, and Escape or Delete during a drag no longer harms the clip.</li>
+          <li>Editing: deleting several notes takes the ones chosen, also after a grace note; an edit keeps the bar's rolls, tremolos and pedal marks, the clef and transposition on the key line, and Windows line endings.</li>
+          <li>Tracks: a new track no longer takes the sound, effects, height or fold of one removed before, and row keys, presets, effect edits and banks stay with their track when tracks are added, removed or moved.</li>
+          <li>Score view: the wheel over the track headers scrolls the tracks, the Page can be zoomed out, large scores take less work and memory, and the MIDI view shows the velocity and timing of notes on two-staff tracks.</li>
+          <li>Audio view: the end of a trimmed clip, looped waveforms, splits, duplicated tracks and solo show and sound as they should.</li>
+          <li>Automation: level and pan lines work for parts of a bank with separate outputs, live, frozen and exported, and every line stays with the music at a playback tempo.</li>
+          <li>Plug-ins: Audio Unit instruments sound again after their window closes, a preset or a retry; edits in a plug-in's window are kept when another track changes; saving with one open no longer unfreezes the other tracks; a plug-in that hangs while exporting or freezing is given up on.</li>
+          <li>Effects: a late effect plays the plain sound instead of a gap and its lines and notes stay on time, large audio buffers no longer stop effects for good, and playback works at 176.4 and 192 kHz.</li>
+          <li>Playback: the playhead no longer jumps after an edit in a large score, short notes no longer hang, long tails are kept in exports, and the metronome no longer skips a click at some tempos.</li>
+          <li>Files: audio is safely on disk before the song names it, a damaged copy is repaired from a good one, backups find their audio, and songs with many tracks open again. A voice alone in a brace keeps its track.</li>
+          <li>Sound banks: a clash shows a row for each track, the preview of a group is what is made, template sounds missing from this computer are kept, and presets are found in their Linux and Windows folders.</li>
+          <li>Maestro and agents: an export has the changes of the same turn or does not start, a reply that breaks off ends with an error, idle connections no longer block others, and photos are sent without their hidden data.</li>
+          <li>Losing the graphics driver no longer closes Brano: it starts drawing again, or offers to save the song first.</li>
+          <li>More of the interface is in Spanish.</li>
+          <li>An upbeat plays as long as it is written, not as a whole bar with silence after it, and so do the bars a repeat or a double barline splits in two. A short bar elsewhere still lasts a whole one. In a song saved before, the audio clips and automation are moved to stay with the notes.</li>
+          <li><code>%%score</code> braces with a bar sign or an inner group, such as <code>{V1 | V2}</code> or <code>{(V1 V2) V3}</code>, give one piano track with the staves the score draws. Before, the tracks below it showed the wrong staves, or the piano was split in two.</li>
+        </ul>
+      </section>
+      <section class="release" id="v0.7.1-beta.1">
+        <h2><a href="#v0.7.1-beta.1">0.7.1-beta.1</a> <time datetime="2026-12-04">2026-12-04</time></h2>
+        <h3>Añadido</h3>
+        <ul>
+          <li>A part's score MIDI channel can be changed from its track sound menu (MIDI channel): sixteen channels, each naming the other parts already on it, so the shared channels a notation export often carries are visible and fixable. The channel is score content, rewritten in the ABC source and exported with the MusicXML; plug-in and bank wiring is not affected.</li>
+          <li>Maestro may change a part's score MIDI channel when asked, and its parts list now reports each part's channel. It still never controls plug-ins, banks or their routing.</li>
+        </ul>
+        <h3>Cambiado</h3>
+        <ul>
+          <li>New brand identity: the ribbon b, one strip of paper that reads as the lowercase initial and as a mirrored eighth note, replaces the seven-event phrase in the SVG masters, the macOS and Windows app icons, the MSIX tiles the Store art and the About dialog. The wordmark's remaining letters are now Lexend SemiBold.</li>
+          <li><code>tools/render-brand-icons.sh</code> derives <code>Brano.icns</code>, <code>Brano.ico</code> and the MSIX tile PNGs from the icon masters.</li>
+          <li>The About dialog link, the Help menu entry (now Help ▸ brano Website) and the Windows installer's product link open <code>https://onpu.dev/brano/</code> instead of the GitHub repository.</li>
+          <li>The transport bar no longer carries the wordmark; the title bar, the app icon and the About dialog name the app.</li>
+          <li>Maestro's model choices follow the current generations: Claude Sonnet 5.5 (the new default), Opus 5.5 and Fable 5.2 lead the Anthropic list, with Opus 5 and Sonnet 5 kept as the previous generation; Moonshot defaults to Kimi K3.1 Pro and Z.ai to GLM-5.4. Saved settings keep the model they name. Cost estimates use the current list prices for these models.</li>
+        </ul>
+        <h3>Corregido</h3>
+        <ul>
+          <li>Opening the tempo editor in the transport bar no longer slides the level meter, the Master fader, the status lights and the display itself sideways, and one click is enough to start typing a tempo.</li>
+        </ul>
+      </section>
       <section class="release" id="v0.7.0-beta.6">
-        <h2><a href="#v0.7.0-beta.6">0.7.0-beta.6</a> <span class="badge">Actual</span> <time datetime="2026-11-18">2026-11-18</time></h2>
+        <h2><a href="#v0.7.0-beta.6">0.7.0-beta.6</a> <time datetime="2026-11-18">2026-11-18</time></h2>
         <h3>Añadido</h3>
         <ul>
           <li>Help ▸ Brano Help opens the online user help (English or Spanish, following the interface language).</li>
