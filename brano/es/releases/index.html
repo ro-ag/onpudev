@@ -35,8 +35,8 @@
     <div class="wrap">
       <h1>Notas de versión</h1>
       <p class="lede">Qué cambió en cada versión de Brano, de la más reciente a la más antigua. Las notas se publican en inglés. La versión actual está en la <a href="../download/">página de descargas</a>.</p>
-      <section class="release" id="v0.8.0-beta.1">
-        <h2><a href="#v0.8.0-beta.1">0.8.0-beta.1</a> <span class="badge">Actual</span> <time datetime="2026-12-23">2026-12-23</time></h2>
+      <section class="release" id="v0.8.0-beta.2">
+        <h2><a href="#v0.8.0-beta.2">0.8.0-beta.2</a> <span class="badge">Actual</span> <time datetime="2026-12-23">2026-12-23</time></h2>
         <h3>Añadido</h3>
         <ul>
           <li>Maestro takes on long arrangements: a request may now take up to 80 steps instead of 12, ends early when it keeps repeating itself, and a busy Claude service is asked again instead of ending the job.</li>
@@ -132,6 +132,8 @@
         </ul>
         <h3>Corregido</h3>
         <ul>
+          <li>The third-party notices now include the music fonts (Leland, Bravura, Leipzig, Academico), the interface library's built-in fonts and VirtuosoNet, whose code the AI Pianist ports.</li>
+          <li>The AI Pianist add-on notice states the model's current license, Apache 2.0, instead of saying it has none and is for non-commercial use only.</li>
           <li>Agents: a wrongly named input is refused by every MCP tool, with the names the tool takes. Before, <code>validate_abc</code> given <code>abc</code> for <code>text</code> checked the open score and could answer "valid" for a text nobody had looked at. Maestro's <code>validate_abc</code> refuses text for the same reason.</li>
           <li>An opened score shows its own sounds and channels at once. The first tracks could show those of the score before it, and the rest no channel.</li>
           <li>Importing MusicXML: a song out of a collection gets its own name, with the collection under it, and a movement goes under the name of its work. The poet, the arranger and the copyright go to their places in the Document tab; they no longer print, cut short or once per page, after the last system.</li>
